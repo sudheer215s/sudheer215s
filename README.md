@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=560&lines=Backend+Engineer+%7C+AI+Application+Backends;Real-Time+LLM+%26+Voice+Pipelines;Distributed+Systems+%26+PostgreSQL+at+Scale)](https://git.io/typing-svg)
 
-🤖 Backend Engineer building the systems behind AI-powered products &nbsp;·&nbsp; 📍 New Delhi, India
+Backend Engineer for AI-powered products &nbsp;·&nbsp; New Delhi, India
 
 [![Email](https://img.shields.io/badge/Email-singhsudheer215%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:singhsudheer215@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sudheer--singh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sudheer-singh-975889195)
@@ -16,7 +16,16 @@
 
 ### `$ whoami`
 
-Backend Engineer building the infrastructure that AI-powered products run on — orchestration layers, real-time inference pipelines, and the async/state-management plumbing that keeps LLM and speech APIs fast and stateless under load. That's paired with 2.5+ years at **C-DOT**, India's national telecom R&D lab, running production systems at a scale most backend engineers never touch: millions of daily lookups, a self-owned database cluster, sub-second latency under load. That production discipline is what I bring to AI backends now.
+I build the backend systems AI products depend on: orchestration layers for LLM and speech APIs, real-time pipelines, and the async/state-management plumbing that keeps those services fast and stateless under load.
+
+That work is grounded in 2.5+ years at **C-DOT**, India's national telecom R&D lab, where I worked on production systems handling millions of subscriber lookups daily, rebuilt a high-availability PostgreSQL cluster, and tuned latency-critical query paths under peak load.
+
+### `$ cat ./current-focus.txt`
+
+- Real-time voice and LLM application backends
+- Stateless service design with shared session state
+- PostgreSQL performance, HA, and failure recovery
+- Distributed systems that stay predictable under load
 
 ### `$ ls ./selected-work`
 
@@ -28,12 +37,7 @@ Backend Engineer building the infrastructure that AI-powered products run on —
 
 Live voice pipeline orchestrating three AI services in sequence — Deepgram STT → GPT translation → TTS playback — end-to-end in under 3 seconds. Python asyncio + connection pooling ran 10+ concurrent WebSocket sessions with zero dropped connections in load tests. Session state lives in Redis so the service stays stateless and scales horizontally without instances needing to know about each other. Deployed on Kubernetes with CI, integration tests, and health checks from day one.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![OpenAI](https://img.shields.io/badge/-OpenAI%20GPT-412991?style=flat-square&logo=openai&logoColor=white)
-![WebSocket](https://img.shields.io/badge/-WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+`Python` `FastAPI` `OpenAI GPT` `Deepgram` `WebSocket` `Redis` `Kubernetes`
 
 [`→ repo`](https://github.com/sudheer215s/TranslateLive)
 
@@ -44,14 +48,7 @@ Live voice pipeline orchestrating three AI services in sequence — Deepgram STT
 
 NestJS monorepo, 5 microservices (User / Post / Graph / Notification / Search) over gRPC. Kafka transactional outbox so events survive mid-flight crashes. Redis fan-out for timelines + Pub/Sub notifications across instances. Elasticsearch full-text search. Runs on Kubernetes with CI/CD, Prometheus/Grafana, and distributed tracing — the systems foundation behind the AI-pipeline work.
 
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-
-[`→ repo`](https://github.com/sudheer215s/distributed-social-backend)
+`NestJS` `TypeScript` `PostgreSQL` `Kafka` `Redis` `Elasticsearch` `Kubernetes`
 
 </td>
 </tr>
@@ -80,7 +77,7 @@ flowchart LR
 
 ### `$ cat ./foundation.md` — production numbers behind the AI work
 
-Most people moving into AI backend work haven't run anything at production scale before. This is the track record that comes with mine, from 2.5+ years running live telecom infrastructure at C-DOT:
+The AI-facing work above is backed by 2.5+ years running live telecom infrastructure at C-DOT:
 
 | metric | value |
 |:--|:--:|
@@ -91,26 +88,23 @@ Most people moving into AI backend work haven't run anything at production scale
 
 ### `$ cat ./stack.json`
 
-**AI / LLM Integration** &nbsp; ![OpenAI](https://img.shields.io/badge/-OpenAI%20GPT-412991?style=flat-square&logo=openai&logoColor=white) ![Deepgram](https://img.shields.io/badge/-Deepgram%20STT-13EF93?style=flat-square) ![WebSocket](https://img.shields.io/badge/-Realtime%20WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white)
+**AI / LLM Integration** &nbsp; `OpenAI GPT` `Deepgram STT` `Realtime WebSocket`
 
-**Languages** &nbsp; ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+**Languages** &nbsp; `Python` `TypeScript` `SQL` `Bash`
 
-**Frameworks** &nbsp; ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+**Frameworks** &nbsp; `FastAPI` `NestJS` `Node.js`
 
-**Data & Messaging** &nbsp; ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/-Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+**Data & Messaging** &nbsp; `PostgreSQL` `Redis` `Kafka` `Elasticsearch` `MongoDB`
 
-**Infra** &nbsp; ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+**Infra** &nbsp; `Docker` `Kubernetes` `AWS` `Linux`
 
 ---
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sudheer215s&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sudheer215s&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak stats" />
+*Pinned repositories below carry the full project detail.*
 
-</div>
-
-<div align="center">
+<br />
 
 *Reach me at [singhsudheer215@gmail.com](mailto:singhsudheer215@gmail.com) or [LinkedIn](https://linkedin.com/in/sudheer-singh-975889195).*
 
