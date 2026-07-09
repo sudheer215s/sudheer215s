@@ -35,7 +35,7 @@ Live voice pipeline orchestrating three AI services in sequence — Deepgram STT
 ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
-[`→ repo`](https://github.com/sudheer215s/translate-live)
+[`→ repo`](https://github.com/sudheer215s/TranslateLive)
 
 </td>
 <td width="50%" valign="top">
